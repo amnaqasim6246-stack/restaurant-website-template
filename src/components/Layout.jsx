@@ -84,7 +84,7 @@ export default function Layout() {
             </p>
           </div>
           <p style={{ margin: 0 }}>
-            Demo template · <Link to="/admin/login">Admin panel</Link>
+            A demo restaurant site · <Link to="/admin/login">Kitchen admin</Link>
           </p>
         </div>
       </footer>

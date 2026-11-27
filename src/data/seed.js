@@ -2,8 +2,8 @@ export const RESTAURANT = {
   name: "Ember & Olive",
   tagline: "A seasonal Mediterranean kitchen",
   description:
-    "A sample restaurant used to demonstrate this website template. Replace the name, copy, menu and contact details with your own when you publish a real site.",
-  address: "14 Ember Lane, Sample Quarter (demo address)",
+    "We keep the menu short and change it when the market is good. Most dishes start on the grill, and we like a little sharpness on the plate — lemon, herbs, a green oil.",
+  address: "14 Ember Lane, the Sample Quarter",
   city: "Demo City",
   phone: "+1 555 010 4482",
   phoneHref: "tel:+15550104482",
@@ -170,7 +170,7 @@ export const SEED_DEALS = [
   {
     id: "d1",
     title: "Midweek set menu",
-    description: "Two courses at lunch, Tuesday to Thursday. Sample offer for the template.",
+    description: "Two courses at lunch, Tuesday to Thursday, while the kitchen can manage it.",
     detail: "12:00–15:00",
     priceLabel: "22 per person",
     active: true,

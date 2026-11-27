@@ -1,73 +1,57 @@
-# Ember & Olive — Restaurant Website Template
+# Ember & Olive
 
-A modern restaurant website template with a public menu, deals, contact details and a demo admin panel for managing content in the browser.
+A restaurant website with a menu, weekly offers, contact details, and a small admin page for editing dishes and deals. I built it as a template that a real kitchen could take and rewrite.
 
-## Features
+The public pages are written as if Ember & Olive were a modest Mediterranean restaurant. The address and phone number are just for the demo, and the admin login is clearly marked as such.
 
-- Home, Menu, Deals, About, and Contact & Location pages
-- Menu filtering by category
-- Sample deals and set-menu offers
-- WhatsApp and call buttons (demo numbers, clearly labelled)
-- Demo contact form that does not send messages
-- Admin panel with a clearly labelled demo login (`demo` / `demo123`)
-- Add, edit and delete menu items and deals
-- Content stored in `localStorage` on this device only, with a reset to sample data
-- Responsive layout and keyboard-accessible navigation
+## What’s in it
 
-All restaurant copy, the address and the phone number are sample content for the template. They do not describe a real business.
+- Home, menu, deals, about, and a contact page with hours
+- Menu filtered by course
+- A WhatsApp button and a call button (demo numbers)
+- A contact form that does not send messages
+- An admin page, stored in the browser with localStorage, for adding, editing and removing menu items and deals
 
-## Tech stack
+Demo admin login: `demo` / `demo123`
 
-- React 18
-- Vite
-- React Router (HashRouter, so it can be hosted on GitHub Pages)
-- CSS (no UI kit)
-- localStorage for the admin panel
+## Built with
+
+React, Vite, and React Router. The admin data never leaves the browser.
 
 ## Screenshots
 
-Home page:
+The home page:
 
 ![Ember and Olive home page](docs/screenshots/home.png)
 
-Filterable menu:
+The menu:
 
-![Menu page with category filters](docs/screenshots/menu.png)
+![Menu page](docs/screenshots/menu.png)
 
-Contact and location:
+Contact and hours:
 
 ![Contact page](docs/screenshots/contact.png)
 
-Demo admin panel:
+The demo admin page:
 
-![Admin panel for menu items](docs/screenshots/admin.png)
+![Admin page](docs/screenshots/admin.png)
 
-## How to run it
+## Running it locally
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open the local URL Vite prints (usually [http://localhost:5173](http://localhost:5173)).
+Then open the address Vite prints, usually http://localhost:5173.
 
-To create a production build:
+To build a production copy:
 
 ```bash
 npm run build
 npm run preview
 ```
 
-### Demo admin
+## Live site
 
-1. Go to `#/admin` or use the Admin link in the header.
-2. Sign in with username `demo` and password `demo123`.
-3. Add, edit or delete menu items and deals. Changes stay in your browser.
-
-## Live demo
-
-_Add your GitHub Pages URL here after you publish the repo, for example:_
-
-`https://YOUR_GITHUB_USERNAME.github.io/restaurant-website-template/`
-
-Because the app uses HashRouter, GitHub Pages can serve the `dist` folder without extra fallback routes.
+[amnaqasim6246-stack.github.io/restaurant-website-template](https://amnaqasim6246-stack.github.io/restaurant-website-template/)

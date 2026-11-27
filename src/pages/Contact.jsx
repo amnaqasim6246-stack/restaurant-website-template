@@ -20,8 +20,8 @@ export default function Contact() {
             <p className="eyebrow">Contact &amp; location</p>
             <h2>Find the table</h2>
             <p>
-              The address, phone number and email below are demo details for the template. They are
-              not a real restaurant.
+              We are on Ember Lane, a short walk from the market. If you are coming in the evening,
+              a message ahead of time is useful on Fridays and Saturdays.
             </p>
           </header>
           <ul className="contact-list">

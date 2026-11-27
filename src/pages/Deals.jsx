@@ -10,7 +10,7 @@ export default function Deals() {
         <header className="section-header">
           <p className="eyebrow">Deals</p>
           <h2>Set menus and seasonal offers</h2>
-          <p>These are sample offers for the template. Turn them off or rewrite them in the admin panel.</p>
+          <p>A few set menus we put on when the week is quieter, or when Sunday feels like a long lunch.</p>
         </header>
         {list.length === 0 ? (
           <p className="empty">There are no active deals at the moment.</p>

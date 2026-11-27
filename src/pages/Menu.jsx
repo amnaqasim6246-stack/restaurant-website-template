@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { CATEGORIES } from "../data/seed";
 import { useStore } from "../context/StoreContext.jsx";
 import { formatPrice } from "../lib/format.js";
+import Reveal from "../components/Reveal.jsx";
 
 export default function Menu() {
   const { menu } = useStore();
@@ -17,11 +18,13 @@ export default function Menu() {
   return (
     <section className="section">
       <div className="container">
+        <Reveal>
         <header className="section-header">
           <p className="eyebrow">Menu</p>
           <h2>What we are serving</h2>
-          <p>Filter by course. Unavailable dishes stay on the list so the kitchen can hide them later from the admin panel.</p>
+          <p>Start with a course, or read the whole list. If a dish is marked unavailable, we have simply run out for now.</p>
         </header>
+        </Reveal>
         <div className="menu-toolbar" role="tablist" aria-label="Menu categories">
           {["All", ...CATEGORIES].map((name) => (
             <button
